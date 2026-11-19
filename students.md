@@ -6,11 +6,8 @@ order: 2
 
 # Current advisees #
 
-Post-doctoral:
-* [Egoitz Laparra](https://egolaparra.github.io/)
-
 Doctoral:
-* [Jeremiah Gaiser](https://wheelerlab.org/people-pages/jeremiah-gaiser/), co-advised with [Travis Wheeler](https://wheelerlab.org/people-pages/travis-wheeler/)
+* [Jeremiah Gaiser](https://wheelerlab.org/people-pages/jeremiah-gaiser/) [Co-advised with [Travis Wheeler](https://wheelerlab.org/people-pages/travis-wheeler/)]
 * [Kadir Bulut Özler](https://www.linkedin.com/in/kbozler/)
 * [Sarah Stueve](https://www.linkedin.com/in/sarah-stueve/)
 * [Jiacheng Zhang](https://www.linkedin.com/in/jiacheng-z-316147142/)
@@ -22,7 +19,12 @@ Masters:
 * Sai Laasya Gorantla
 * Shreemithra Naveen
 
-# Graduated students #
+# Past postdocs #
+
+* [Egoitz Laparra](https://egolaparra.github.io/), 2017-2025
+* [John Culnan](https://www.linkedin.com/in/john-culnan-354a224a/), 2022
+
+# Past students #
 
 * [Gaurav Sharma](https://www.linkedin.com/in/gauravsh0812/), Ph.D., Information, University of Arizona, 2026  
   Dissertation: [Representation Learning for Intelligent Visual Understanding](https://repository.arizona.edu/handle/10150/681309)  
