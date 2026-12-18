@@ -10,7 +10,7 @@ I am an Associate Professor at the [College of Information Science](https://info
 I am part of a large community of artificial intelligence, machine learning, and [natural language processing researchers at the University of Arizona](http://nlp.arizona.edu/).
 My research interests include modeling the language of time and timelines, normalizing text to medical and geospatial ontologies, and information extraction models for clinical applications.
 
-Interested in working with me? See the [FAQ](/faq.html)!
+Interested in working with me? Before sending an email, see the [FAQ](/faq.html)!
 {: .alert .alert-danger}
 
 I previously worked
